@@ -1,0 +1,9 @@
+# One command, no secret keys:  docker compose up --build
+# Then open http://localhost:8080 in Google Chrome and allow the microphone.
+services:
+  web:
+    build: .
+    image: kadai-kural:latest
+    ports:
+      - "8080:80"
+    restart: unless-stopped
