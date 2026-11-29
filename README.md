@@ -16,7 +16,7 @@ Built for *Build for Bharat*, Round 2, by team **Infinity Loopers**. Theme: **Li
 ```bash
 docker compose up --build
 ```
-Open **http://localhost:8080** in **Google Chrome** and allow the microphone.
+Open **http://localhost:8080** (port set in `docker-compose.yml`) in **Google Chrome** and allow the microphone.
 
 ### Option 2: Node
 ```bash
@@ -25,7 +25,7 @@ npm run dev        # http://localhost:5173
 npm test           # 19 end-to-end conversation tests, no browser needed
 ```
 
-**Environment variables:** none. Speech recognition and speech output use the browser's built-in Web Speech API, and data stays on the device in `localStorage`.
+**Environment variables:** none (see `.env.example`). The app starts without a `.env` file. Speech recognition and speech output use the browser's built-in Web Speech API, and data stays on the device in `localStorage`.
 
 **Browser:** Google Chrome on Android or desktop (Edge works too). Safari and Firefox don't support the Web Speech recognition API, so on those browsers the app shows a typing box instead. Chrome's speech recognition needs an internet connection. The microphone only works on `https://` or `localhost`.
 
