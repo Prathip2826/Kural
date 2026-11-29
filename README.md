@@ -6,6 +6,8 @@ The shopkeeper just speaks, in Tamil, English, Hindi or a mix, and the app recor
 > "Ramesh annan ku 250 rupaai udhaar, arisi um paruppum"
 > → "ரமேஷ் அண்ணன், 250 ரூபாய் உதார் குறிச்சாச்சு. மொத்தம் 640 ரூபாய் பாக்கி."
 
+**Live demo:** https://kural-rose.vercel.app (open in Chrome, allow the mic) · **Video:** https://youtu.be/ILrHcXgshvk
+
 Built for *Build for Bharat*, Round 2, by team **Infinity Loopers**. Theme: **Livelihoods and small business**.
 
 ---
